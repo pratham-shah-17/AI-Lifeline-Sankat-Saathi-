@@ -1,0 +1,32 @@
+[
+  {
+    "category": "Medical Emergency",
+    "title": "First Aid for Heatstroke",
+    "content": "Heatstroke requires immediate medical attention. Move the person to a cool area. Remove excess clothing. Cool them rapidly by spraying them with cool water or fanning them. Apply ice packs to the armpits, groin, neck, and back. If they are conscious and can swallow, give them cool water to drink. Do not give sugary or alcoholic beverages."
+  },
+  {
+    "category": "Medical Emergency (Hindi)",
+    "title": "लू लगने पर प्राथमिक उपचार (First Aid for Heatstroke - Hindi)",
+    "content": "लू (हीटस्ट्रोक) लगने पर तुरंत चिकित्सा सहायता की आवश्यकता होती है। व्यक्ति को ठंडी जगह पर ले जाएं। अतिरिक्त कपड़े हटा दें। ठंडे पानी का छिड़काव करके या पंखा चलाकर उन्हें तुरंत ठंडा करें। कांख, कमर, गर्दन और पीठ पर बर्फ के टुकड़े लगाएं। यदि वे होश में हैं और निगल सकते हैं, तो उन्हें पीने के लिए ठंडा पानी दें।"
+  },
+  {
+    "category": "Medical Emergency",
+    "title": "First Aid for Minor Burns",
+    "content": "For minor burns, immediately run cool (not cold) running water over the burn for 10-15 minutes or until the pain eases. Do not apply ice. Clean the burn gently with soap and water. Apply a thin layer of aloe vera gel or burn ointment. Wrap the burn loosely with a sterile gauze bandage. Do not pop blisters."
+  },
+  {
+    "category": "Government Scheme",
+    "title": "Pradhan Mantri Kisan Samman Nidhi (PM-KISAN)",
+    "content": "PM-KISAN is a central sector scheme in India that provides income support of ₹6,000 per year to all landholding farmer families. The amount is transferred in three equal installments of ₹2,000 directly into the bank accounts of the beneficiaries. To apply, visit the PM-KISAN portal or contact the local patwari/revenue official."
+  },
+  {
+    "category": "Government Scheme (Hindi)",
+    "title": "प्रधानमंत्री किसान सम्मान निधि (PM-KISAN - Hindi)",
+    "content": "पीएम-किसान (PM-KISAN) भारत में एक केंद्रीय क्षेत्र की योजना है जो सभी भूमिधारक किसान परिवारों को प्रति वर्ष ₹6,000 की आय सहायता प्रदान करती है। यह राशि लाभार्थियों के बैंक खातों में सीधे ₹2,000 की तीन समान किस्तों में स्थानांतरित की जाती है। आवेदन करने के लिए पीएम-किसान पोर्टल पर जाएं या स्थानीय पटवारी से संपर्क करें।"
+  },
+  {
+    "category": "Disaster Response",
+    "title": "Flood Safety Guidelines",
+    "content": "During a flood: Move to higher ground immediately. Do not walk or drive through floodwaters—just 6 inches of moving water can knock you down, and 12 inches can sweep your vehicle away. Stay out of rooms where water covers the electrical outlets. Turn off utilities at the main switches if instructed by authorities."
+  }
+]

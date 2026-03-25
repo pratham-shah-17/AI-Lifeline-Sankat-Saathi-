@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Crisis Companion</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="app-container">
+        <header>
+            <div class="header-title">
+                <i class="fa-solid fa-house-medical-flag"></i>
+                <h1>AI Crisis Companion</h1>
+            </div>
+            <div class="header-controls">
+                <select id="lang-selector">
+                    <option value="en">English</option>
+                    <option value="hi">हिंदी (Hindi)</option>
+                </select>
+            </div>
+        </header>
+
+        <main id="chat-container">
+            <div class="chat-messages" id="chat-messages">
+                <div class="message ai-message">
+                    <div class="bubble">Hello! I am your AI Crisis Companion. I provide assistance regarding medical guidance, government schemes, and disaster response. How can I assist you today?</div>
+                </div>
+            </div>
+        </main>
+
+        <div class="input-area">
+            <div class="input-wrapper">
+                <button id="mic-btn" class="icon-btn" title="Tap to speak"><i class="fa-solid fa-microphone"></i></button>
+                <input type="text" id="user-input" placeholder="Type your emergency query here...">
+                <button id="send-btn" class="icon-btn primary" title="Send message"><i class="fa-solid fa-paper-plane"></i></button>
+            </div>
+            <div class="disclaimer-text">
+                ⚠️ Information provided is AI-generated and not a substitute for professional medical or legal advice.
+            </div>
+        </div>
+    </div>
+    <script src="app.js"></script>
+</body>
+</html>
